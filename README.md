@@ -6,7 +6,7 @@ Assistant de pilotage économique pour WoW Forever. Add-on gratuit, sans dépend
 
 | Document | Contenu |
 |---|---|
-| [Conception fonctionnelle](docs/02_CONCEPTION_FONCTIONNELLE.md) | À valider avant tout code. Décisions en section 10 |
+| [Conception fonctionnelle](docs/02_CONCEPTION_FONCTIONNELLE.md) | Décisions du joueur en section 10 |
 | [Restrictions du client](docs/01_RESTRICTIONS_CLIENT.md) | Étude du client et prévisions H1 à H32 |
 | [Tests du Probe](docs/03_TESTS_PROBE.md) | Installation et 26 tests en jeu |
 

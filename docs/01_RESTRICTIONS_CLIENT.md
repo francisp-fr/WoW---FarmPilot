@@ -7,7 +7,7 @@ Aucun point de ce document n'est testé en jeu. Le Probe tranche.
 
 - La source d'interface du client live (1.60.1, build 71619) a été lue. C'est la source principale.
 - La 1.60.2, présente sur le PTR (build 71567), **ferme `C_Navigation` aux add-ons**. La position reconstruite en donjon (H22) perd sa méthode à cette mise à jour.
-- Aucune base de points de récolte étudiée n'a une provenance propre. GatherLite est aspiré de Wowhead. pfQuest vient de VMaNGOS et porte sur Classic.
+- GatherLite est importé de Wowhead : écarté. Classic-DB de CMaNGOS est sous GPL v3 : candidate, mais ses données portent sur Classic.
 - Le nom de royaume est masqué. La clé de personnage de la base de données doit s'en passer.
 - La mise en vente, l'annulation et le courrier ne sont pas marqués comme fermés aux add-ons. Le Probe doit le confirmer.
 
@@ -90,7 +90,7 @@ Lecture : Blizzard ferme la position en donjon pour la seconde fois. La premièr
 | H28 | Fausse à ce jour | Un projet tiers attend l'ouverture des données par Blizzard | C |
 | H29 | Vraie | Fonctions présentes en bêta | B |
 
-Ajouts proposés, à valider :
+Ajouts validés par le joueur :
 
 | # | Hypothèse | Pourquoi |
 |---|---|---|
@@ -104,10 +104,11 @@ Ajouts proposés, à valider :
 |---|---|---|---|
 | GatherLite | Code d'origine en MIT. Distribution en GPL-3.0 ou ultérieure | 30 544 points importés des pages Wowhead Forever par navigateur automatisé. Le journal d'import signale un refus HTTP 405 du site | Ne pas embarquer |
 | pfQuest | MIT | Base du projet VMaNGOS. Données Classic | Ne pas embarquer sans vérifier la licence amont |
+| Classic-DB (CMaNGOS) | GPL v3 | Base communautaire Classic. Le projet signale des éléments de Blizzard hors GPL | Candidate. Licence à valider par le joueur |
 | Questie | Permission requise | Non étudiée | Sur permission écrite |
 
 Une licence ne vaut que pour ce que son auteur possède. Ces add-ons ne possèdent pas leurs coordonnées.
-Le mode dégradé du prompt (section 8.3) s'applique : pas de base statique, points du joueur, puis points partagés.
+Le joueur a décidé d'embarquer une base. Classic-DB est la seule source étudiée dont les données portent une licence explicite.
 
 ## Limites de cette étude
 

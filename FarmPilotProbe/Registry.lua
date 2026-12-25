@@ -32,7 +32,7 @@ ns.HYPOTHESES = {
     { "H27", "Poster et annuler une enchère sur clic", "clic" },
     { "H28", "Source officielle de prix HV pour l'EU", "hors jeu" },
     { "H29", "Relever le courrier HV sur clic", "clic" },
-    -- Proposées par l'étude du client. Voir docs/01_RESTRICTIONS_CLIENT.md.
+    -- Ajoutées après l'étude du client. Voir docs/01_RESTRICTIONS_CLIENT.md.
     { "H30", "Clé de personnage stable sans nom de royaume", "auto" },
     { "H31", "Messages de butin et d'or lisibles en instance", "auto" },
     { "H32", "Événements de mort de créature lisibles", "auto" },
