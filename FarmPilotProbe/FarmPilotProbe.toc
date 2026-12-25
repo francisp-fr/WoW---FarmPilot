@@ -1,0 +1,15 @@
+## Interface: 16001, 16002
+## Title: FarmPilot Probe
+## Notes: Diagnostic du client WoW Forever pour FarmPilot. Commande : /fpp
+## Notes-enUS: WoW Forever client diagnostics for FarmPilot. Command: /fpp
+## Author: FarmPilot
+## Version: 0.1.0
+## SavedVariables: FarmPilotProbeDB
+## SavedVariablesPerCharacter: FarmPilotProbeCharDB
+## X-License: MIT
+
+Core.lua
+Registry.lua
+Passive.lua
+Actions.lua
+Window.lua
