@@ -7,7 +7,7 @@ Aucun point de ce document n'est testé en jeu. Le Probe tranche.
 
 - La source d'interface du client live (1.60.1, build 71619) a été lue. C'est la source principale.
 - La 1.60.2, présente sur le PTR (build 71567), **ferme `C_Navigation` aux add-ons**. La position reconstruite en donjon (H22) perd sa méthode à cette mise à jour.
-- GatherLite est importé de Wowhead : écarté. Classic-DB de CMaNGOS est sous GPL v3 : candidate, mais ses données portent sur Classic.
+- GatherLite est importé de Wowhead : écarté. Classic-DB de CMaNGOS est sous GPL v3 : retenue par le joueur. Ses données portent sur Classic.
 - Le nom de royaume est masqué. La clé de personnage de la base de données doit s'en passer.
 - La mise en vente, l'annulation et le courrier ne sont pas marqués comme fermés aux add-ons. Le Probe doit le confirmer.
 
@@ -104,7 +104,7 @@ Ajouts validés par le joueur :
 |---|---|---|---|
 | GatherLite | Code d'origine en MIT. Distribution en GPL-3.0 ou ultérieure | 30 544 points importés des pages Wowhead Forever par navigateur automatisé. Le journal d'import signale un refus HTTP 405 du site | Ne pas embarquer |
 | pfQuest | MIT | Base du projet VMaNGOS. Données Classic | Ne pas embarquer sans vérifier la licence amont |
-| Classic-DB (CMaNGOS) | GPL v3 | Base communautaire Classic. Le projet signale des éléments de Blizzard hors GPL | Candidate. Licence à valider par le joueur |
+| Classic-DB (CMaNGOS) | GPL v3 | Base communautaire Classic. Le projet signale des éléments de Blizzard hors GPL | Retenue par le joueur |
 | Questie | Permission requise | Non étudiée | Sur permission écrite |
 
 Une licence ne vaut que pour ce que son auteur possède. Ces add-ons ne possèdent pas leurs coordonnées.

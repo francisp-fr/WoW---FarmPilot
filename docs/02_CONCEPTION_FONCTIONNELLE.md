@@ -9,7 +9,7 @@ Référence : prompt maître v7, non versionné tant que le dépôt est public. 
 - Le cœur de valeur est la chaîne : gain attribué, rendement mesuré, action conseillée, écart constaté.
 - Décidé : la position reconstruite en donjon est abandonnée. La 1.60.2 ferme la méthode.
 - Décidé : un scan HV ciblé passe à l'incrément 2. Sans prix, l'Advisor classe mal.
-- Décidé : une base de points Classic est embarquée. Sa licence est à trancher avant l'incrément 3.
+- Décidé : une base de points Classic est embarquée. Source : Classic-DB, sous GPL v3, intégrée à l'incrément 3.
 - Condition d'arrêt : H19 fausse sur le live. Sans persistance, pas de produit.
 
 ## 2. Reformulation du besoin
@@ -176,9 +176,9 @@ Les probabilités sont des opinions.
 ### D3. Base statique de points
 
 - Recommandation initiale : aucune base. Le joueur l'a refusée.
-- Source proposée : [Classic-DB de CMaNGOS](https://github.com/cmangos/classic-db). Le projet se déclare sous GPL v3 et précise qu'il contient des éléments de Blizzard hors de cette licence.
-- Effet : les données embarquées et l'archive qui les contient suivent la GPL v3. À valider par le joueur avant l'intégration (section 3 du prompt).
-- Proposition : données dans un dossier séparé de l'archive, sous GPL v3. Code de FarmPilot sous MIT, compatible.
+- Source retenue par le joueur le 26 décembre 2026 : [Classic-DB de CMaNGOS](https://github.com/cmangos/classic-db). Le projet se déclare sous GPL v3 et précise qu'il contient des éléments de Blizzard hors de cette licence.
+- Effet : les données embarquées et l'archive qui les contient suivent la GPL v3. Accepté par le joueur (section 3 du prompt).
+- Organisation : données dans un dossier séparé de l'archive, sous GPL v3. Code de FarmPilot sous MIT, compatible.
 - Limite : données Classic. Les ressources et zones propres à Forever sont absentes. Chaque point est affiché « Classic » jusqu'à une récolte du joueur.
 - Écartées : GatherLite (import de Wowhead), pfQuest (dérivé de VMaNGOS, le dépôt de données amont n'affiche aucune licence).
 - Contrôle à l'incrément 3 : comparer un échantillon de points aux nœuds réels avant de l'activer par défaut.
@@ -223,7 +223,7 @@ Les probabilités sont des opinions.
 | 0 | Cadrage | - | Rapport du Probe |
 | 1 | Socle | Attribution de la récolte et du vol dès cette étape | Écart d'or sous 1 % sur une session |
 | 2 | Décider | + scan HV ciblé | Jalon : l'Advisor est-il utile ? |
-| 3 | Récolter | Base Classic sous GPL v3, si licence validée | Flèche à moins de 5 m |
+| 3 | Récolter | Base Classic sous GPL v3 | Flèche à moins de 5 m |
 | 4 | Rogue | - | Chaque tentative qualifiée ou « indéterminée » |
 | 5 | Vendre | Scan complet et analyse | Jalon : négoce ? |
 | 5b | Négocier | - | Aucune action sans clic |

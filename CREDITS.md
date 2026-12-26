@@ -1,6 +1,8 @@
 # Crédits
 
-Aucun code ni aucune donnée de tiers n'est embarqué.
+Aucun code ni aucune donnée de tiers n'est embarqué à ce jour.
+
+Prévu à l'incrément 3 : points de récolte de [Classic-DB (CMaNGOS)](https://github.com/cmangos/classic-db), GPL v3, dans un dossier séparé avec leur licence.
 
 Sources étudiées, sans copie :
 
